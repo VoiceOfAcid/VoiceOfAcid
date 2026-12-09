@@ -45,6 +45,13 @@
 
 ✦ [**Instagram (@VoiceOfAcid)**](https://instagram.com) • [**sign my atabook! 🪼**](https://voiceofacid.atabook.org) ✦
 
+---
+
+#### ‧₊˚ 🌊 **blinkies** ˚₊‧
+
+<img width="150" height="20" alt="0038-exitbutton2" src="https://github.com/user-attachments/assets/f7e2eb4c-5b5e-491f-b3c7-b34bf20cf6b9" />
+
+
 <br>
 
 <sub>✧･ﾟ: *thanks for stopping by my profile!* *:･ﾟ✧</sub>
