@@ -51,6 +51,14 @@
 
 <img width="150" height="20" alt="0038-exitbutton2" src="https://github.com/user-attachments/assets/f7e2eb4c-5b5e-491f-b3c7-b34bf20cf6b9" />
 
+<img width="150" height="20" alt="0141-digigender" src="https://github.com/user-attachments/assets/771ba870-3772-46eb-ae39-27fd3d15fc29" />
+
+<img width="150" height="20" alt="0142-virusgender" src="https://github.com/user-attachments/assets/3f18270c-44d0-4958-8947-d512b2b4da07" />
+
+<img width="150" height="20" alt="0224-raincloud" src="https://github.com/user-attachments/assets/1912c0f4-3f6e-4fb9-adb6-28fe8e5d4a85" />
+
+<img width="150" height="20" alt="0010-blue" src="https://github.com/user-attachments/assets/af221c15-cb69-4410-9e73-55c48b43b44c" />
+
 
 <br>
 
