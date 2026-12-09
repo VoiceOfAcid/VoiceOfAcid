@@ -4,10 +4,6 @@
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/VoiceOfAcid) 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=VoiceOfAcid&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=VoiceOfAcid&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=VoiceOfAcid&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=VoiceOfAcid&theme=radical&no-frame=false&no-bg=true&margin-w=4)
