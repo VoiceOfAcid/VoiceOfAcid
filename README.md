@@ -43,7 +43,7 @@
 
 #### ‧₊˚ 🌊 **socials & guestbook** ˚₊‧
 
-✦ [**Instagram (@VoiceOfAcid)**](https://instagram.com) • [**sign my atabook! 🪼**](https://voiceofacid.atabook.org) • [**color my tree!**](https://colormytree.me/2026/01M9E852B5M1HMB8JDFJ9ZQM3Q) ✦
+✦ [**Instagram**](https://www.instagram.com/voiceofacid) • [**sign my atabook! 🪼**](https://voiceofacid.atabook.org) • [**color my tree!**](https://colormytree.me/2026/01M9E852B5M1HMB8JDFJ9ZQM3Q) ✦
 
 ---
 
