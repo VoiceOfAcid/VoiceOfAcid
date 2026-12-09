@@ -33,6 +33,7 @@
 
 <img width="160" height="200" alt="pony-town-Aerōn-stand-name-fixed-padded-4x" src="https://github.com/user-attachments/assets/c900e595-889c-4984-865f-dfccad69db91" />
 
+<img width="160" height="200" alt="pony-town-Kiwi🌱-stand-name-fixed-padded-4x" src="https://github.com/user-attachments/assets/f9be72a6-940c-4214-aa6d-2deed53b07fb" />
 
 <br>
 
