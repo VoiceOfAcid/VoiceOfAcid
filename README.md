@@ -30,7 +30,7 @@
 
 #### ‧₊˚ 🌐 **socials** ˚₊‧
 
-[![Instagram](https://shields.io)](https://instagram.com/VoiceOfAcid)
+[![Instagram](https://shields.io)](https://instagram.com)
 
 <br>
 
