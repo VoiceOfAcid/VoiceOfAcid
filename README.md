@@ -35,6 +35,8 @@
 
 <img width="160" height="200" alt="pony-town-Kiwi🌱-stand-name-fixed-padded-4x" src="https://github.com/user-attachments/assets/f9be72a6-940c-4214-aa6d-2deed53b07fb" />
 
+<img width="160" height="200" alt="pony-town-🌸cotton🌸-stand-name-fixed-padded-4x" src="https://github.com/user-attachments/assets/94544ebd-1409-4779-9ba6-f1c30ed1269d" />
+
 <br>
 
 ---
