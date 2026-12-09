@@ -27,6 +27,17 @@
 
 ---
 
+#### ‧₊˚ 🪼 **my skins** ˚₊‧
+
+<img width="160" height="200" alt="pony-town-🐬Asbak🌱-stand-name-fixed-padded-toy156-4x" src="https://github.com/user-attachments/assets/3b5b1692-11bb-47bc-b9a8-f6b6fc1e0d5f" />
+
+<img width="160" height="200" alt="pony-town-Aerōn-stand-name-fixed-padded-4x" src="https://github.com/user-attachments/assets/c900e595-889c-4984-865f-dfccad69db91" />
+
+
+<br>
+
+---
+
 #### ‧₊˚ 🌊 **socials & guestbook** ˚₊‧
 
 ✦ [**Instagram (@VoiceOfAcid)**](https://instagram.com) • [**sign my atabook! 🪼**](https://voiceofacid.atabook.org) ✦
@@ -36,4 +47,3 @@
 <sub>✧･ﾟ: *thanks for stopping by my profile!* *:･ﾟ✧</sub>
 
 </div>
-
